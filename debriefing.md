@@ -46,7 +46,7 @@ Wat is noodzakelijk om te kunnen starten met de opdracht?
 Style guide - figma
 Html, css, javascript
 Team canvas
-Welke teamleden moet je aanstellen? Finn, Rick en Sascha.
+Welke teamleden moet je aanstellen? Finn, Rick en Sascha en nayome
 
 Wat is het budget en is er voldoende budget? Er is geen budget.
 
